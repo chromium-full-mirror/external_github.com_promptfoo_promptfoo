@@ -6,10 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.127.1](https://github.com/promptfoo/promptfoo/compare/0.127.0...0.127.1) (2026-12-03)
 
-
 ### Bug Fixes
 
-* **cli:** restrict TargetLink redirects to the same origin ([#12789](https://github.com/promptfoo/promptfoo/issues/12789)) ([68ed6c1](https://github.com/promptfoo/promptfoo/commit/68ed6c1c243159a0c808ebb6bd18524325c9cee7))
+- **cli:** restrict TargetLink redirects to the same origin ([#12789](https://github.com/promptfoo/promptfoo/issues/12789)) ([68ed6c1](https://github.com/promptfoo/promptfoo/commit/68ed6c1c243159a0c808ebb6bd18524325c9cee7))
 
 ## [0.127.0](https://github.com/promptfoo/promptfoo/compare/0.126.0...0.127.0) (2026-12-02)
 
